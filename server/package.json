@@ -1,29 +1,31 @@
 {
- "dependencies": {
-    "cors": "^2.8.6",
-    "dotenv": "^18.0.10",
-    "express": "^5.3.0",
-    "mongoose": "^9.13.0",
-    "morgan": "^1.12.1",
-    "pg": "^8.23.1"
-  },
-  "name": "server",
+  "name": "adso-polyglot-backend",
   "version": "1.0.0",
-  "description": "DIRECTORIO SERVER",
+  "description": "Backend API REST con persistencia políglota PostgreSQL y MongoDB Atlas - SENA ADSO CADPH",
+  "type": "module",
   "main": "src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node --watch src/server.js",
     "dev": "node --watch src/server.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/JCGuerreroM/mi-Proyecto-Adso.git"
-  },
-  "keywords": [],
-  "type": "module",
-  "bugs": {
-    "url": "https://github.com/JCGuerreroM/mi-Proyecto-Adso/issues"
-  },
-  "homepage": "https://github.com/JCGuerreroM/mi-Proyecto-Adso#readme"
+  "keywords": [
+    "sena",
+    "adso",
+    "express",
+    "postgresql",
+    "mongodb",
+    "polyglot"
+  ],
+  "author": "Aprendiz ADSO - CADPH Garzón",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^8.2.1",
+    "mongoose": "^8.7.0",
+    "morgan": "^1.10.0",
+    "pg": "^8.13.0"
+  }
 }
